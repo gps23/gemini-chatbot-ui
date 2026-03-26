@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Medical AI Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    🏥 Medical AI Assistant
+    <p>Your smart health companion</p>
+  </div>
+
+  <div id="chatbox" class="chatbox"></div>
+
+  <div class="input-area">
+    <input id="msg" type="text" placeholder="Describe your symptoms..." />
+    <button onclick="sendMessage()">Send</button>
+  </div>
+
+  <div class="disclaimer">
+    ⚠️ General advice only. Consult a doctor for serious conditions.
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

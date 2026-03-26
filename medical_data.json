@@ -1,0 +1,18 @@
+{
+  "fever": {
+    "advice": "Stay hydrated, take rest, and use paracetamol if needed.",
+    "doctor": "See a doctor if fever lasts more than 3 days."
+  },
+  "headache": {
+    "advice": "Drink water, rest, avoid screen time.",
+    "doctor": "Consult doctor if severe or frequent."
+  },
+  "cold": {
+    "advice": "Steam inhalation, warm fluids, rest.",
+    "doctor": "See doctor if breathing difficulty occurs."
+  },
+  "stomach pain": {
+    "advice": "Avoid spicy food, drink water.",
+    "doctor": "Consult doctor if pain is severe."
+  }
+}
